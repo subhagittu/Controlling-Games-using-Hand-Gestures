@@ -106,12 +106,31 @@ while True:
     # ── Finger counting ───────────────────────────────────────────────────────
     fingers = []
     if lmList:
-        # Thumb (horizontal comparison)
-        if lmList[tipIds[0]][1] > lmList[tipIds[0] - 1][1]:
-            fingers.append(1)
+        # ── Thumb: use left/right comparison based on hand orientation ────────
+        # Determine hand side geometrically:
+        #   Wrist = lm[0], Pinky-MCP = lm[17], Index-MCP = lm[5]
+        #   If pinky_x < index_x  → user's LEFT hand (in normal/mirrored view)
+        #   If pinky_x > index_x  → user's RIGHT hand
+        wrist_x   = lmList[0][1]
+        index_mcp_x = lmList[5][1]
+        pinky_mcp_x = lmList[17][1]
+        # is_left_hand: pinky MCP is to the left of index MCP in screen coords
+        is_left_hand = pinky_mcp_x < index_mcp_x
+
+        if is_left_hand:
+            # Left hand: thumb tip to the RIGHT of IP joint means extended
+            if lmList[tipIds[0]][1] > lmList[tipIds[0] - 1][1]:
+                fingers.append(1)
+            else:
+                fingers.append(0)
         else:
-            fingers.append(0)
-        # Other four fingers (vertical comparison)
+            # Right hand: thumb tip to the LEFT of IP joint means extended
+            if lmList[tipIds[0]][1] < lmList[tipIds[0] - 1][1]:
+                fingers.append(1)
+            else:
+                fingers.append(0)
+
+        # Other four fingers (vertical comparison — same for both hands)
         for i in range(1, 5):
             if lmList[tipIds[i]][2] < lmList[tipIds[i] - 2][2]:
                 fingers.append(1)
@@ -120,8 +139,14 @@ while True:
 
         total = fingers.count(1)
 
+        # ── Flat/open hand detection (4 or 5 fingers up) ──────────────────────
+        # Check that all four main fingers (index–pinky) are extended
+        four_fingers_up = all(fingers[i] == 1 for i in range(1, 5))
+
         # ── Gesture → key mapping ─────────────────────────────────────────────
-        if total == 4 and text == "Right":
+        # LEFT gesture:  user places FLAT LEFT HAND (open palm, left hand)
+        # RIGHT gesture: user places FLAT RIGHT HAND (open palm, right hand)
+        if four_fingers_up and is_left_hand:
             draw_hud(bgr_frame, "LEFT", (255, 255, 0))
             KeyOn(left_key_pressed)
             current_key_pressed.add(left_key_pressed)
@@ -129,7 +154,7 @@ while True:
             keyPressed = True
             key_count += 1
 
-        elif total == 5 and text == "Left":
+        elif four_fingers_up and not is_left_hand:
             draw_hud(bgr_frame, "RIGHT", (255, 182, 193))
             KeyOn(right_key_pressed)
             current_key_pressed.add(right_key_pressed)
