@@ -1,0 +1,383 @@
+{
+  "main": {
+    "id": "ef35604a698c4e6b",
+    "type": "split",
+    "children": [
+      {
+        "id": "17bddf879cb6f79b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "daf867fbec36c6b7",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "graph",
+              "state": {},
+              "pinned": true,
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "f5fbc01a0edf1da5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "__pycache__/pycache hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "pycache hub"
+            }
+          },
+          {
+            "id": "bcf31917e3cf5bf4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Image/LEFT/LEFT_Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "LEFT_Hub"
+            }
+          },
+          {
+            "id": "12fbad557e2a044b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MP_Data/UP/29/29_Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "29_Hub"
+            }
+          },
+          {
+            "id": "0b05be052ead0e03",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MP_Data/DOWN/DOWN_Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "DOWN_Hub"
+            }
+          },
+          {
+            "id": "39bdb98cb97fa170",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "f18cc7f089a4c72b",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "b33b9a5bc7e4a929",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          },
+          {
+            "id": "bfefb1ef75140a26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MP_Data/DOWN/13/13_Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "13_Hub"
+            }
+          },
+          {
+            "id": "b7b1ff2399058055",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "MP_Data/DOWN/23/23_Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "23_Hub"
+            }
+          },
+          {
+            "id": "b3dd2f4ab884b007",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "games using hands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "games using hands"
+            }
+          },
+          {
+            "id": "ed75935a15d14fbc",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "games using hands.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "games using hands"
+            }
+          },
+          {
+            "id": "cd040b3ce7c4e1de",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "__pycache__/pycache hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "pycache hub"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bd5318e7231819fb",
+    "type": "split",
+    "children": [
+      {
+        "id": "6499c58479dbbf8b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c153a5a04072e5ca",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "b515c2df52f2b342",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bddc06b0e9f439b5",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "9add46504a689832",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb678e9b03c1aefc",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "37958eda41115efb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Image/DOWN/57.png",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 57"
+            }
+          },
+          {
+            "id": "a19cb6cbee34e40e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Image/DOWN/57.png",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 57"
+            }
+          },
+          {
+            "id": "4412ccc64c03d73d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "5fc421d9f01699e3",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b21de1ba7d5cb486",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Image/DOWN/57.png",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 57"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "daf867fbec36c6b7",
+  "lastOpenFiles": [
+    "__pycache__/pycache hub.md",
+    "MP_Data/LEFT/1/1_Hub.md",
+    "MP_Data/DOWN/0/0_Hub.md",
+    "Image/DOWN/DOWN_Hub.md",
+    "Image_Hub.md",
+    "games using hands.md",
+    "MP_Data/DOWN/23/23_Hub.md",
+    "MP_Data/DOWN/13/13_Hub.md",
+    "~$Project PPT.pptx",
+    "MP_Data/DOWN/DOWN_Hub.md",
+    "MP_Data/UP/29/29_Hub.md",
+    "Image/LEFT/LEFT_Hub.md",
+    "Image/RIGHT/RIGHT_Hub.md",
+    "MP_Data/LEFT/LEFT_Hub.md",
+    "MP_Data/RIGHT/29/29_Hub.md",
+    "MP_Data/DOWN/29/29_Hub.md",
+    "MP_Data/UP/28/28_Hub.md",
+    "MP_Data/UP/27/27_Hub.md",
+    "MP_Data/UP/26/26_Hub.md",
+    "MP_Data/UP/25/25_Hub.md",
+    "MP_Data/UP/24/24_Hub.md",
+    "MP_Data/UP/23/23_Hub.md",
+    "MP_Data/UP/22/22_Hub.md",
+    "MP_Data/UP/21/21_Hub.md",
+    "MP_Data/UP/20/20_Hub.md",
+    "MP_Data/UP/19/19_Hub.md",
+    "MP_Data/UP/18/18_Hub.md",
+    "Image/DOWN/61.png",
+    "Image/DOWN/57.png",
+    "Image/DOWN/0.png",
+    "link roots",
+    "Image/DOWN/3.png",
+    "Image/DOWN/1.png",
+    "Image/DOWN/56.png",
+    "Project Report.pdf",
+    "Image/DOWN/60.png",
+    "Image/DOWN/59.png",
+    "Image/DOWN/2.png",
+    "Image/DOWN/6.png",
+    "links"
+  ]
+}
